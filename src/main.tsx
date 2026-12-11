@@ -8,8 +8,7 @@ import './index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
-      <DemoProvider>
+<BrowserRouter basename={import.meta.env.BASE_URL}>      <DemoProvider>
         <App />
         <Toaster position="bottom-right" richColors closeButton toastOptions={{ style: { borderRadius: '1rem', fontFamily: 'inherit' } }} />
       </DemoProvider>

@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/Event-manager/',
+  base: '/event-manager/',
   build: {
     chunkSizeWarningLimit: 1500,
     sourcemap: false,
